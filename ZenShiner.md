@@ -9,6 +9,7 @@ For  driving the load, I had to have corner cases which are not available in mos
 
 **Introducing ZenShiner :**
  https://github.com/formanojhr/zenshiner
+I hope more source contributions and grow this project for the benefit of the world.
 
 This project’s objective is to contain tools that could stress test any HttpServer with ConcurrentHttpRequests in a non blocking* way and responses are captured and also test corner cases for a http server like response/ request streaming.
 
